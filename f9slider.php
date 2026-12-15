@@ -21,7 +21,7 @@ if ( ! defined( 'F9SLIDER_PLUGIN_FILE' ) ) {
 
 // Include the main F9slider class.
 if ( ! class_exists( 'F9slider', false ) ) {
-	include_once dirname( __FILE__ ) . '/includes/class-f9slider.php';
+	include_once __DIR__ . '/includes/class-f9slider.php';
 }
 
 /**
