@@ -12,8 +12,6 @@
 	<!-- Show progress and sniff codes in all reports -->
 	<arg value="sp" />
 
-	<config name="installed_paths" value="vendor/wp-coding-standards/wpcs" />
-
 	<!-- Rules -->
 	<rule ref="WordPress" />
 
